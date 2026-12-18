@@ -2,6 +2,8 @@
 
 **Software Engineer · Full-Stack Team Lead** — Damascus, Syria
 
+![Available for work](https://img.shields.io/badge/Available_for_work-2ea44f?style=flat-square)
+
 [Portfolio](https://kareem-alkoul.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kareem-alkoul) · [Email](mailto:kareemalkoul1986@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/15849317/kareem-alkoul)
 
 ## About
