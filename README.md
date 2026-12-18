@@ -1,99 +1,136 @@
-# Hi, I’m @kareemalkoul
-![](https://komarev.com/ghpvc/?username=kareemalkoul&style=flat)
-## About Me
-- Graduate From Information Technology Engineering as AI Engineer:
-  - Damascus University.
-  - GPA 78.06%
-
-## I’m interested in computer sciences and AI's domains
-
-- I'm specialized in AI.
-- I’m currently learning Data Scinces, machine learning and computer vision.
-- I’m looking to collaborate on sharing knowledge and information about Data Science and python and some stuff acheived by new technology in this world.
-- How I develop in AI and Data sciences.
-
-
-## Backend Developer 
-- Node.js,Expressjs and Nest.js.
-- MongoDB, MySql and PostgresSql.
-- Prisma ORM
-
-## Android Developer 
-- Flutter Developer.
-- Anroid Native, jetpack Compose.
-
-[![NestJS]](https://dart.dev/)
-
-## 🧰 Languages and Tools
-
-### 📚 Frameworks, Platforms, and Libraries
-
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat&logo=sequelize&logoColor=white)
-![i18n](https://img.shields.io/badge/i18n-3178C6?style=flat&logo=i18next&logoColor=white)
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-
-### 🧑‍💻 Programming Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-
-### 📦 Package Managers
-
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat&logo=pnpm&logoColor=white)
-![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=flat&logo=yarn&logoColor=white)
-
-### 🐳 Containerization
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-### 🖌️ UI Frameworks
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![JetPack Compose](https://img.shields.io/badge/JetPack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
-
-
-
-## My Accounts:
+<!-- Banner -->
 <p align="center">
-<a href="https://www.linkedin.com/in/kareem-alg%C3%BCl-24b3581b1/"><img alt="LinkedIn" src="https://img.shields.io/badge/Linkedin-kareem_alGül-blue?logo=linkedin&logoColor=%230A66C2"></a>
-<a href="https://github.com/kareemalkoul"><img src="https://img.shields.io/badge/github-kareemalkoul-181717?logo=github&logoColor=%23181717" alt="github - kareemalkoul"></a>
-<a href="https://stackoverflow.com/users/15849317/kareem-alkoul"><img src="https://img.shields.io/badge/stack_overflow-kareem_alkoul-F58025?logo=stack+overflow&logoColor=%23F58025" alt="stack overflow - kareem alkoul"></a>
-<a href="mailto:kareemalkoul1986@gmail.com"><img src="https://img.shields.io/badge/gmail-kareemalkoul-EA4335?logo=gmail&logoColor=%23EA4335" alt="gmail - kareemalkoul"></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Kareem%20Alkoul&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Team%20Lead%20%E2%80%A2%20Backend%20%26%20AI%20Systems&descAlignY=58&descSize=18&animation=fadeIn" alt="Kareem Alkoul" />
 </p>
 
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2C9AD8&center=true&vCenter=true&width=640&lines=Building+scalable+backends+with+NestJS+%26+Go;Running+LLMs+in+production+(vLLM+%C2%B7+LiteLLM);Leading+teams+at+Najeeb.AI+%F0%9F%9A%80;Microservices+%C2%B7+CI%2FCD+%C2%B7+Cloud" alt="Typing intro" /></a>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/kareem-alkoul"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-beryl-kappa-55.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:kareemalkoul1986@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://stackoverflow.com/users/15849317/kareem-alkoul"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <img src="https://komarev.com/ghpvc/?username=kareemalkoul&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" />
+</p>
 
+---
 
+## 👨‍💻 About me
 
+```ts
+const kareem = {
+  role: "Full-Stack Engineer / Team Lead @ Najeeb.AI",
+  location: "Damascus, Syria 🇸🇾",
+  experience: "4+ years",
+  focus: ["Backend systems", "Microservices", "LLMs in production", "DevOps"],
+  education: [
+    "B.Sc. Information Technology Engineering (AI) — Damascus University",
+    "MBA (in progress) — Syrian Virtual University",
+  ],
+  currently: "Leading an AI-powered insurance fraud detection platform",
+  askMeAbout: ["NestJS", "Go", "BullMQ", "vLLM / LiteLLM", "CI/CD", "Scaling"],
+};
+```
 
+## 🏆 Highlights
 
+| | |
+|---|---|
+| ⚡ **300% faster backend** | Re-worked the insurance data analysis & validation platform at Najeeb.AI for speed and stability |
+| 🧠 **LLMs in production** | Cut inference latency with **vLLM, LiteLLM and LMCache** |
+| ☁️ **Multi-cloud** | Ship and run workloads on **GCP, OCI, RunPod and DigitalOcean**, picked by cost and need |
+| 📈 **Observability** | Real-time health checks and alerts with **Grafana, Prometheus and Loki** |
+| 🔌 **Integrations** | POS systems, VoIP platforms and payment gateways at Larsa |
+| 👥 **Leadership** | Team lead at Najeeb.AI · led a volunteer content team for 2+ years |
 
-  [Flutter]:https://img.shields.io/badge/Flutter-02569B?style=flat&logo=appveyorlogo=Flutter&logoColor=white&color=087EF5
-  [Kotlin]:https://img.shields.io/badge/Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white
-  [Flutter-v1.7.8]:https://img.shields.io/badge/Flutter-v1.7.8-2ea44f?logo=flutter&logoColor=white
-  [Compose]:https://img.shields.io/badge/Compose-535353?logo=Jetpack+Compose
-  [Dart]:https://img.shields.io/badge/Dart-535353?logo=Dart&logoColor=white&style=flat
-  [Linkedin]:https://www.linkedin.com/in/kareem-alg%C3%BCl-24b3581b1/
-  [NestJs]:https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white
-  [Prisma]:https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white
+## 💼 Experience
 
+<details open>
+<summary><b>Najeeb.AI</b> — Full-Stack Engineer / Team Lead · 🇸🇦 KSA · <i>Jun 2025 – Present</i></summary>
+
+- Lead development of an insurance fraud detection system on distributed components and microservices
+- Keep data consistent and service communication reliable across the system
+- Background processing of large data loads with **BullMQ**; caching and race-condition fixes for data integrity
+- E2E testing with Jest, load testing and benchmarks to drive scaling decisions
+- Write integration docs and review migration plans with clients' technical teams
+
+`NestJS` `BullMQ` `PostgreSQL` `Python` `OpenAI` `vLLM` `LiteLLM` `Docker` `Grafana`
+</details>
+
+<details>
+<summary><b>Larsa</b> — Full-Stack Developer · 🇦🇪 UAE · <i>Jun 2024 – Jun 2025</i></summary>
+
+- Built e-commerce components of an enterprise SaaS product in a microservices architecture
+- **MERN stack + Go**; **Redis** caching and **NATS Streaming** for real-time messaging
+- Integrated POS systems, VoIP platforms and payment gateways, working with third-party technical teams
+
+`Node.js` `Go` `MongoDB` `React` `Redis` `NATS`
+</details>
+
+<details>
+<summary><b>Brain-Socket</b> — Full-Stack Engineer · 🇦🇪 UAE · <i>Apr 2023 – Jun 2024</i></summary>
+
+- Built MVPs with Node.js / NestJS (monolith and microservices) on MySQL, PostgreSQL and MongoDB, following SOLID and clean code
+- Built web apps with **React and Next.js**, together with UI/UX designers
+- Ran **GitLab CI/CD** with self-hosted runners; managed VPS servers on DigitalOcean and Cloudflare
+
+`NestJS` `React` `Next.js` `MongoDB` `GitLab CI` `Docker`
+</details>
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🛡️ **Najeeb.AI** | AI platform for insurance data analysis, validation and fraud detection | NestJS · BullMQ · Postgres · Python · LLMs · Docker |
+| 🛒 **Larsa SaaS** | Enterprise e-commerce SaaS on microservices | Node.js · Go · MongoDB · NATS |
+| 🧸 **Momily** | E-commerce and content system with admin panel and web client | NestJS · React · Next.js · MongoDB |
+| 🍔 **Taswela Delivery** | Food delivery platform, 10,000+ users and 100+ daily orders | PHP · MySQL |
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,go,py,bash&perline=10" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,prisma,react,nextjs,tailwind&perline=10" alt="Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=10" alt="Databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,ansible,gitlab,github,githubactions,gcp,cloudflare,grafana,prometheus,linux&perline=11" alt="DevOps" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white" alt="NATS" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" />
+  <img src="https://img.shields.io/badge/LiteLLM-1F2937?style=flat-square" alt="LiteLLM" />
+  <img src="https://img.shields.io/badge/LMCache-6E40C9?style=flat-square" alt="LMCache" />
+  <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud" />
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean" />
+  <img src="https://img.shields.io/badge/RunPod-673AB7?style=flat-square" alt="RunPod" />
+  <img src="https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Loki" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kareemalkoul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kareemalkoul&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kareemalkoul&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/2c9ad8/kareemalkoul" alt="Contribution chart" />
+</p>
+
+## 🤝 Beyond code
+
+**RBCs Team** — Team Leader & Content Writer *(Sep 2020 – Feb 2023)*: led a volunteer team that researched, rewrote and organized university lecture content, mentored members and ran timelines.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="Footer" />
+</p>
